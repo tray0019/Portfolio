@@ -22,9 +22,10 @@ const experiences: ExperienceItem[] = [
     logoAlt: "RCMP logo",
     bullets: [
       "Executed manual, smoke, regression, and functional test cases for a government platform.",
-      "Logged, tracked, and verified software defects using Azure DevOps.",
-      "Documented test steps, defect reproduction details, expected results, and actual results.",
+      "Reported 70+ defects in Azure DevOps with clear reproduction steps, expected results, and actual results.",
+      "Tested dashboard features, user workflows, and high-priority application areas.",
       "Collaborated with developers and QA team members during release testing and defect validation.",
+      "Created onboarding documentation and supported a junior QA co-op.",
     ],
   },
   {
@@ -49,7 +50,7 @@ function Experience() {
   return (
     <section className="experience" id="experience">
       <div className="experience-content">
-        <p className="experience-kicker">Experience</p>
+        <h2 className="section-title">Professional experience</h2>
 
         <div className="experience-list">
           {experiences.map((experience) => (
@@ -57,7 +58,7 @@ function Experience() {
               <div className="experience-header">
                 <div className="experience-main-info">
                   <div className="experience-title-row">
-                    <h2>{experience.role}</h2>
+                    <h3>{experience.role}</h3>
                     <span className="experience-date">{experience.date}</span>
                   </div>
 
