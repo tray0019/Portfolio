@@ -27,8 +27,9 @@
   font-weight: 600;
 }
 
-.navbar-contact span {
+.navbar-contact .navbar-brand {
   font-weight: 600;
+  color: var(--text-h);
 }
 
 /* Mobile */

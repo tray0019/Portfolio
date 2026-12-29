@@ -1,58 +1,95 @@
-
-
 .hero {
   width: 100%;
   max-width: 1000px;
   margin: 0 auto;
-  padding: 3rem 1rem 1rem;
+  padding: 4rem 1rem 2.5rem;
   text-align: center;
   border-bottom: 1px solid var(--border);
 }
 
 .hero-kicker {
-  margin-bottom: 0.75rem;
-  font-size: 0.9rem;
+  margin: 0 0 0.8rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  letter-spacing: 0.08rem;
 }
 
+.hero h1 {
+  margin: 0 0 0.65rem;
+  line-height: 1.1;
+  font-weight: 600;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+}
 
+.hero h2 {
+  font-size: clamp(1.15rem, 3vw, 1.5rem);
+  margin-bottom: 1rem;
+}
 
 .hero-description {
-  max-width: 650px;
+  max-width: 670px;
   margin: 0 auto;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 
 .hero-links {
   display: flex;
   justify-content: center;
+  flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 1.5rem;
 }
 
 .hero-links a {
   padding: 0.65rem 1rem;
-  border: 1px solid #dcdcdc;
+  border: 1px solid var(--border);
   border-radius: 8px;
-  color: inherit;
+  color: var(--text-h);
   text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
 }
 
-.hero-links a:hover {
-  text-decoration: underline;
+.hero-links .hero-primary-link {
+  background: #111;
+  color: white;
+  border-color: #111;
 }
 
-@media (max-width: 768px) {
-  .hero {
-    padding-top: 3rem;
-  }
+.hero-links a:hover { text-decoration: underline; }
 
-  .hero h1 {
-    font-size: 2.25rem;
-  }
+.hero-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 2.2rem auto 0;
+  max-width: 760px;
+  gap: 0.8rem;
+}
 
-  .hero-links {
-    flex-wrap: wrap;
-  }
+.hero-highlights div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.85rem;
+  background: #f8f8f9;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.hero-highlights strong {
+  color: var(--text-h);
+  font-size: 1.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.hero-highlights span { font-size: 0.78rem; line-height: 1.4; }
+
+@media (max-width: 560px) {
+  .hero { padding: 2.5rem 1rem 1.5rem; }
+  .hero-highlights { grid-template-columns: 1fr; gap: 0.5rem; }
+  .hero-highlights div { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+  .hero-highlights strong { font-size: 1.05rem; }
 }

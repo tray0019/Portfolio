@@ -47,7 +47,7 @@
   flex-wrap: wrap;
 }
 
-.experience-title-row h2 {
+.experience-title-row h3 {
   font-size: 1.25rem;
   margin: 0;
 }
@@ -140,3 +140,4 @@
 .experience-card {
   text-align: left;
 }
+.experience-title-row h3 { font-weight: 600; color: var(--text-h); }

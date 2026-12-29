@@ -22,25 +22,26 @@ const experiences: ExperienceItem[] = [
     logoAlt: "RCMP logo",
     bullets: [
       "Executed manual, smoke, regression, and functional test cases for a government platform.",
-      "Logged, tracked, and verified software defects using Azure DevOps.",
-      "Documented test steps, defect reproduction details, expected results, and actual results.",
+      "Reported 70+ defects in Azure DevOps with clear reproduction steps, expected results, and actual results.",
+      "Tested dashboard features, user workflows, and high-priority application areas.",
       "Collaborated with developers and QA team members during release testing and defect validation.",
+      "Created onboarding documentation and supported a junior QA co-op.",
     ],
   },
   {
-    role: "Freelance Web Developer",
-    company: "Grateful Living Care Services",
-    date: "2026 - Present",
-    tags: ["Next.js", "Vercel", "Responsive Design", "Client Work"],
+    role: "Freelance Web Developer / Application Support",
+    company: "Grateful Living Care Services Inc. & Design Typist",
+    date: "May 2026 – Present",
+    tags: ["Next.js", "Vercel", "Responsive Design", "Application Support", "Functional Testing"],
     link: "https://tray0019-gratefulliving.vercel.app",
-    linkText: "View Staging Site",
-    logo: "/images/logos/grateful-living-logo.png",
-    logoAlt: "Grateful Living Care Services logo",
+    linkText: "View Grateful Living staging site",
     bullets: [
       "Redeveloped a WordPress website into a custom Next.js application.",
       "Built responsive layouts, interactive UI components, forms, and client-requested updates.",
       "Deployed staging versions through Vercel for client review and feedback.",
       "Troubleshot layout, responsiveness, performance, and deployment issues using browser developer tools.",
+      "Collaborated with Design Typist on development support and functional testing for a management and administration web application.",
+      "Investigated and reproduced application issues, documented defects, and validated fixes.",
     ],
   },
 ];
@@ -49,7 +50,7 @@ function Experience() {
   return (
     <section className="experience" id="experience">
       <div className="experience-content">
-        <p className="experience-kicker">Experience</p>
+        <h2 className="section-title">Professional experience</h2>
 
         <div className="experience-list">
           {experiences.map((experience) => (
@@ -57,7 +58,7 @@ function Experience() {
               <div className="experience-header">
                 <div className="experience-main-info">
                   <div className="experience-title-row">
-                    <h2>{experience.role}</h2>
+                    <h3>{experience.role}</h3>
                     <span className="experience-date">{experience.date}</span>
                   </div>
 
