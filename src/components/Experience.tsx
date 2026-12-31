@@ -21,7 +21,7 @@ const experiences: ExperienceItem[] = [
     logo: "/images/logos/rcmp-logo.webp",
     logoAlt: "RCMP logo",
     bullets: [
-      "Executed manual, smoke, regression, and functional test cases for a government platform.",
+      "Manually executed functional and regression test cases for a government platform.",
       "Reported 70+ defects in Azure DevOps with clear reproduction steps, expected results, and actual results.",
       "Tested dashboard features, user workflows, and high-priority application areas.",
       "Collaborated with developers and QA team members during release testing and defect validation.",

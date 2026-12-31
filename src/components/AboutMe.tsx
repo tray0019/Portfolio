@@ -3,7 +3,7 @@ import "./AboutMe.css";
 const capabilities = [
   {
     title: "Quality assurance",
-    description: "Functional, smoke, and regression testing; defect investigation and reporting; API validation with Postman; and hands-on practice with JUnit, Mockito, and Selenium.",
+    description: "Functional and regression testing; defect investigation and reporting; API validation with Postman; and hands-on practice with JUnit, Mockito, and Selenium.",
   },
   {
     title: "Application development",
