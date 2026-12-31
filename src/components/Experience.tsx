@@ -24,7 +24,7 @@ const experiences: ExperienceItem[] = [
       "Manually executed functional and regression test cases for a government platform.",
       "Reported 70+ defects in Azure DevOps with clear reproduction steps, expected results, and actual results.",
       "Tested dashboard features, user workflows, and high-priority application areas.",
-      "Collaborated with developers and QA team members during release testing and defect validation.",
+      "Worked with the project team to investigate issues found during release testing.",
       "Created onboarding documentation and supported a junior QA co-op.",
     ],
   },
